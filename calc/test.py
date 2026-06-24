@@ -6,3 +6,7 @@ print(addition)
 
 subtraction = a-b
 print(subtraction)
+
+multiplication = a*b
+print(multiplication)
+
